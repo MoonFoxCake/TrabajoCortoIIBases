@@ -17,7 +17,7 @@ then
 fi
 
 #use the SA password from the environment variable
-/opt/mssql-tools/bin/sqlcmd \
+/opt/mssql-tools18/bin/sqlcmd \
     -S localhost \
     -U sa \
     -P $SA_PASSWORD \

@@ -22,6 +22,7 @@ fi
     -U sa \
     -P $SA_PASSWORD \
     -d master \
-    -i $SQL_SCRIPT
+    -i $SQL_SCRIPT \
+    -C
 
 echo "#######      AOAG script execution completed     #######"
